@@ -1,0 +1,13 @@
+# Compiled binaries & icons
+*.exe
+*.ico
+
+# Local settings & state
+hud-settings.ini
+last-reviewed.txt
+
+# Runtime logs & backups
+*.log
+BlockLogs/
+ConnLogs/
+backup/
